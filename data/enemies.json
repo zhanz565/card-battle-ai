@@ -1,0 +1,11 @@
+{
+  "moss_golem": {
+    "name": "Moss Golem",
+    "max_hp": 75,
+    "intent_cycle": [
+      {"name": "Smash",  "effects": [{"type": "damage", "amount": 14}]},
+      {"name": "Harden", "effects": [{"type": "block", "amount": 10}, {"type": "damage", "amount": 7}]},
+      {"name": "Grow",   "effects": [{"type": "gain_power", "amount": 3}]}
+    ]
+  }
+}
